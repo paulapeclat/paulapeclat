@@ -204,6 +204,7 @@
     </circle>
     <circle cx="25" cy="172.1" r="4.5" fill="#27C49C" stroke="#FFFFFF" stroke-width="1"/>
     <text x="55.2684" y="200.62" font-size="13" font-weight="700" fill="rgba(255,255,255,0.85)" text-anchor="middle">Moçambique</text>
+    <text x="55.2684" y="216.62" font-size="10.5" font-weight="600" fill="#27C49C" text-anchor="middle" opacity="0.85">aulas online</text>
   </g>
 
   <!-- ================= ROTAS ================= -->

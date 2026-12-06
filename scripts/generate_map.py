@@ -360,6 +360,7 @@ def main():
     </circle>
     <circle cx="{mz_pin[0]:g}" cy="{mz_pin[1]:g}" r="4.5" fill="{VERDE_AGUA}" stroke="#FFFFFF" stroke-width="1"/>
     <text x="{MZ_W / 2:g}" y="{MZ_H + 20:g}" font-size="13" font-weight="700" fill="rgba(255,255,255,0.85)" text-anchor="middle">Moçambique</text>
+    <text x="{MZ_W / 2:g}" y="{MZ_H + 36:g}" font-size="10.5" font-weight="600" fill="{VERDE_AGUA}" text-anchor="middle" opacity="0.85">aulas online</text>
   </g>
 
   <!-- ================= ROTAS ================= -->
