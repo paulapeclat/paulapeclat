@@ -68,7 +68,7 @@
 ### 🗺️ Reach Map
 
 <div align="center">
-<img src="assets/mapa-alcance.svg" alt="Reach map with real geography — students from all 27 Brazilian states, Portugal and New York, with routes departing from Rio de Janeiro" width="100%">
+<img src="assets/mapa-alcance.svg" alt="Reach map with real geography — students from all 27 Brazilian states, Portugal, Mozambique and New York, with routes departing from Rio de Janeiro" width="100%">
 </div>
 
 <br>

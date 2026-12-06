@@ -3,7 +3,7 @@
 Gera assets/mapa-alcance.svg a partir de data/alcance.json.
 
 Os contornos de cada estado vêm da malha real das UFs (data/brasil-ufs.json)
-e Portugal é projetado de coordenadas reais do litoral e da fronteira.
+Portugal e Moçambique são projetados de coordenadas reais do litoral e da fronteira.
 
 Paula só edita data/alcance.json (base, lista de estados, textos) e comita.
 O workflow regenera o mapa automaticamente.
@@ -104,6 +104,31 @@ def render_pt():
     parts = [f'    <g fill="{AZUL}" fill-opacity="0.55" stroke="{PRETO}" stroke-width="0.7" stroke-linejoin="round">']
     for nome, aneis in distritos.items():
         d = " ".join(polygon(anel, pt) for anel in aneis)
+        parts.append(f'      <path d="{d}"><title>{nome}</title></path>')
+    parts.append("    </g>")
+    return "\n".join(parts)
+
+
+# ------------------------------------------------------------- MOÇAMBIQUE
+# Contorno real do país (Natural Earth, via johan/world.geo.json), em data/mocambique.json.
+MZ_FILE = ROOT / "data" / "mocambique.json"
+MZ_SY = 11
+MZ_SX = MZ_SY * 0.948  # cos(18.5°)
+MZ_LON0, MZ_LAT0 = 30.18, -10.32
+MZ_W, MZ_H = 10.6 * MZ_SX, 16.42 * MZ_SY
+MZ_ORIGIN = (630, 228)
+MZ_PIN = (32.58, -25.97)  # Maputo
+
+
+def mz(lon, lat):
+    return round((lon - MZ_LON0) * MZ_SX, 1), round((MZ_LAT0 - lat) * MZ_SY, 1)
+
+
+def render_mz():
+    paises = json.loads(MZ_FILE.read_text(encoding="utf-8"))
+    parts = [f'    <g fill="{VERDE_AGUA}" fill-opacity="0.55" stroke="{PRETO}" stroke-width="0.7" stroke-linejoin="round">']
+    for nome, aneis in paises.items():
+        d = " ".join(polygon(anel, mz) for anel in aneis)
         parts.append(f'      <path d="{d}"><title>{nome}</title></path>')
     parts.append("    </g>")
     return "\n".join(parts)
@@ -213,10 +238,14 @@ def main():
     px, py = PT_ORIGIN[0] + pt_pin[0], PT_ORIGIN[1] + pt_pin[1]
     rota_pt = f"M {bx:g} {by:g} Q {bx + (px - bx) * 0.55:.0f} 30 {px:g} {py:g}"
     pt_svg = render_pt()
+    mz_pin = mz(*MZ_PIN)
+    mx, my = MZ_ORIGIN[0] + mz_pin[0], MZ_ORIGIN[1] + mz_pin[1]
+    rota_mz = f"M {bx:g} {by:g} Q {bx + (mx - bx) * 0.5:.0f} 215 {mx:g} {my:g}"
+    mz_svg = render_mz()
 
     ufs_svg, _ = render_ufs(estados)
 
-    svg = f'''<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Mapa de alcance com geografia real: {caption}, Portugal e Nova York, com rotas animadas partindo da base {base}">
+    svg = f'''<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Mapa de alcance com geografia real: {caption}, Portugal, Moçambique e Nova York, com rotas animadas partindo da base {base}">
   <defs>
     <radialGradient id="mGlowCyan" cx="18%" cy="75%" r="60%">
       <stop offset="0%" stop-color="{AZUL}" stop-opacity="0.25"/>
@@ -237,6 +266,10 @@ def main():
     <linearGradient id="arcGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="{ROSA}"/>
       <stop offset="100%" stop-color="{AZUL}"/>
+    </linearGradient>
+    <linearGradient id="arcGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{ROSA}"/>
+      <stop offset="100%" stop-color="{VERDE_AGUA}"/>
     </linearGradient>
     <filter id="mGrain">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
@@ -317,12 +350,27 @@ def main():
     <text x="{PT_W / 2:g}" y="{PT_H + 38:g}" font-size="10.5" font-weight="600" fill="{AZUL}" text-anchor="middle" opacity="0.85">aulas online</text>
   </g>
 
+  <!-- ================= MOÇAMBIQUE (contorno real) ================= -->
+  <g transform="translate({MZ_ORIGIN[0]},{MZ_ORIGIN[1]})">
+    <animateTransform attributeName="transform" type="translate" values="{MZ_ORIGIN[0]} {MZ_ORIGIN[1]};{MZ_ORIGIN[0]} {MZ_ORIGIN[1] - 6};{MZ_ORIGIN[0]} {MZ_ORIGIN[1]}" dur="9s" repeatCount="indefinite"/>
+{mz_svg}
+    <circle cx="{mz_pin[0]:g}" cy="{mz_pin[1]:g}" r="10" fill="none" stroke="{VERDE_AGUA}" stroke-width="1.4">
+      <animate attributeName="r" values="4;16" dur="2.6s" begin="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2.6s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="{mz_pin[0]:g}" cy="{mz_pin[1]:g}" r="4.5" fill="{VERDE_AGUA}" stroke="#FFFFFF" stroke-width="1"/>
+    <text x="{MZ_W / 2:g}" y="{MZ_H + 20:g}" font-size="13" font-weight="700" fill="rgba(255,255,255,0.85)" text-anchor="middle">Moçambique</text>
+  </g>
+
   <!-- ================= ROTAS ================= -->
   <path id="rota-ny" d="{rota_ny}" fill="none" stroke="url(#arcGrad1)" stroke-width="2" stroke-dasharray="3 9" opacity="0.8">
     <animate attributeName="stroke-dashoffset" values="0;-12" dur="0.9s" repeatCount="indefinite"/>
   </path>
   <path id="rota-pt" d="{rota_pt}" fill="none" stroke="url(#arcGrad2)" stroke-width="2" stroke-dasharray="3 9" opacity="0.8">
     <animate attributeName="stroke-dashoffset" values="0;-12" dur="0.9s" begin="0.45s" repeatCount="indefinite"/>
+  </path>
+  <path id="rota-mz" d="{rota_mz}" fill="none" stroke="url(#arcGrad3)" stroke-width="2" stroke-dasharray="3 9" opacity="0.8">
+    <animate attributeName="stroke-dashoffset" values="0;-12" dur="0.9s" begin="0.3s" repeatCount="indefinite"/>
   </path>
 
   <g>
@@ -340,6 +388,14 @@ def main():
     <circle r="5.5" fill="{AZUL}" opacity="0.25"/>
     <circle r="2.6" fill="#FFFFFF"/>
     <rect x="-14" y="-1" width="12" height="2" rx="1" fill="{AZUL}" opacity="0.5"/>
+  </g>
+  <g>
+    <animateMotion dur="6.2s" begin="2.2s" repeatCount="indefinite" rotate="auto">
+      <mpath xlink:href="#rota-mz"/>
+    </animateMotion>
+    <circle r="5.5" fill="{VERDE_AGUA}" opacity="0.25"/>
+    <circle r="2.6" fill="#FFFFFF"/>
+    <rect x="-14" y="-1" width="12" height="2" rx="1" fill="{VERDE_AGUA}" opacity="0.5"/>
   </g>
 
   <!-- ================= LEGENDA ================= -->

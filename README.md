@@ -80,7 +80,7 @@ Sou pedagoga, pesquisadora e game developer. Passo os dias entre crianças crian
 ### 🗺️ Mapa de Alcance
 
 <div align="center">
-<img src="assets/mapa-alcance.svg" alt="Mapa de alcance com alunos de todos os 27 estados do Brasil, Portugal e Nova York, com rotas partindo do Rio de Janeiro" width="100%">
+<img src="assets/mapa-alcance.svg" alt="Mapa de alcance com alunos de todos os 27 estados do Brasil, Portugal, Moçambique e Nova York, com rotas partindo do Rio de Janeiro" width="100%">
 </div>
 
 <br>
