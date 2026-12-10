@@ -56,9 +56,9 @@
 ### ✨ Media education resources of the day, from Brazil to the world
 
 <!--RECURSO-START-->
-🇧🇷 **Brazil** · [Instituto Vero](https://vero.org.br): Educação midiática e cidadania digital, com foco em jovens e criadores de conteúdo. <sub>(PT)</sub>
+🇧🇷 **Brazil** · [Lupa Educação](https://lupa.uol.com.br/educacao): Braço educativo da Agência Lupa: oficinas e cursos de checagem de fatos para escolas. <sub>(PT)</sub>
 
-🌍 **World** · [GDevelop](https://gdevelop.io): Engine de jogos sem código (eventos), open source. <sub>(PT)</sub>
+🌍 **World** · [Teachable Machine](https://teachablemachine.withgoogle.com): Treinamento de modelos de IA sem código; ótima porta de entrada para discutir vieses e dados. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>every day, one Brazilian and one international resource from my curated list <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
