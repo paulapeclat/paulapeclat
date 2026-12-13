@@ -70,9 +70,9 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### ✨ Ressources du jour en éducation aux médias, du Brésil vers le monde
 
 <!--RECURSO-START-->
-🇧🇷 **Brésil** · [TIC Kids Online Brasil (CETIC.br)](https://cetic.br/pesquisa/kids-online/): Principal levantamento nacional sobre uso de internet por crianças e adolescentes. <sub>(PT)</sub>
+🇧🇷 **Brésil** · [CETIC.br](https://cetic.br): Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação; dados sobre TIC em educação, domicílios e cultura. <sub>(PT)</sub>
 
-🌍 **Monde** · [Data Detox Kit (Tactical Tech)](https://datadetoxkit.org): Guia para hábitos digitais mais saudáveis — privacidade, bem-estar e desinformação — com versão em português. <sub>(PT)</sub>
+🌍 **Monde** · [Comunicar](https://www.revistacomunicar.com): Revista ibero-americana de comunicação e educação, indexada internacionalmente. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>chaque jour, une référence brésilienne et une internationale tirées de ma liste <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
