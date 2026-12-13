@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Atualiza a seção "Recurso do dia" no README.md e README.en.md com um item
+Atualiza a seção "Recurso do dia" no README.md (inglês) e nas versões PT/ES/FR com um item
 da lista curada awesome-educacao-midiatica, rotacionando por dia do ano.
 
 Mostra dois recursos por dia, cada um com a sua rotação:
@@ -61,10 +61,20 @@ def main():
         f"🇧🇷 **Brazil** · [{br_nome}]({br_url}): {br_desc}. <sub>(PT)</sub>\n\n"
         f"🌍 **World** · [{mu_nome}]({mu_url}): {mu_desc}. <sub>(PT)</sub>"
     )
+    es = (
+        f"🇧🇷 **Brasil** · [{br_nome}]({br_url}): {br_desc}. <sub>(PT)</sub>\n\n"
+        f"🌍 **Mundo** · [{mu_nome}]({mu_url}): {mu_desc}. <sub>(PT)</sub>"
+    )
+    fr = (
+        f"🇧🇷 **Brésil** · [{br_nome}]({br_url}): {br_desc}. <sub>(PT)</sub>\n\n"
+        f"🌍 **Monde** · [{mu_nome}]({mu_url}): {mu_desc}. <sub>(PT)</sub>"
+    )
 
     for readme, texto in [
-        (ROOT / "README.md", pt),
-        (ROOT / "README.en.md", en),
+        (ROOT / "README.pt.md", pt),
+        (ROOT / "README.md", en),
+        (ROOT / "README.es.md", es),
+        (ROOT / "README.fr.md", fr),
     ]:
         if not readme.exists():
             continue
