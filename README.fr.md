@@ -17,6 +17,8 @@
 
 Salut ! Je suis Paula Peclat 👋
 
+**Éducatrice numérique qui forme la prochaine génération de créateurs de technologie.**
+
 Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec des enfants, à créer des jeux, à écrire des articles sur les enfances et à coder des scripts que j'utilise moi-même en cours. Ce profil est à moitié carnet de terrain, à moitié salle d'arcade. Fais comme chez toi et explore tout.
 
 <br>
@@ -80,7 +82,7 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### 🗺️ Carte de Portée
 
 <div align="center">
-<img src="assets/mapa-alcance.svg" alt="Carte de portée avec des élèves des 27 États du Brésil, du Portugal, du Mozambique et de New York, avec des routes partant de Rio de Janeiro" width="100%">
+<img src="assets/mapa-alcance.svg" alt="Carte de portée avec des élèves des 27 États du Brésil, du Portugal, de France, du Mozambique et de New York, avec des routes partant de Rio de Janeiro" width="100%">
 </div>
 
 <br>
