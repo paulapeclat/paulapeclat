@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Paula Peclat, Educação Tecnológica" width="100%">
+<img src="assets/banner.png" alt="Paula Peclat, Tech Education" width="100%">
 
 <a href="https://paulapeclat.com.br"><img src="assets/typing.svg" alt="typing" height="40"></a>
 
@@ -9,78 +9,78 @@
 
 <br><br>
 
-🇧🇷 **Português** · <a href="README.en.md">🇺🇸 English</a>
+🇺🇸 **English** · <a href="README.pt.md">🇧🇷 Português</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.fr.md">🇫🇷 Français</a>
 
 </div>
 
 <br>
 
-Oi! Eu sou a Paula Peclat 👋
+Hi! I'm Paula Peclat 👋
 
-Sou pedagoga, pesquisadora e game developer. Passo os dias entre crianças criando jogos, artigos sobre infâncias e scripts que eu mesma uso nas aulas. Este perfil é meio caderno de campo, meio fliperama. Fique à vontade pra mexer em tudo.
+I'm an educator, researcher and game developer. My days go by among children, creating games, writing papers about childhoods and building scripts I use in my own classes. This profile is part field notebook, part arcade. Feel free to poke around.
 
 <br>
 
-### 🔭 O que eu faço
+### 🔭 What I do
 
-**Pesquisa.** Faço mestrado em Educação no PPGEduc/UFRRJ, com orientação da Profª Drª Anelise Monteiro do Nascimento. Estudo como as crianças vivem o digital juntas, com os amigos, a partir da Sociologia da Infância (Corsaro, Sarmento). Parto de uma ideia simples que guia tudo o que faço: criança produz cultura, não só consome tela.
+**Research.** I'm doing a master's in Education at PPGEduc/UFRRJ (Brazil), advised by Prof. Dr. Anelise Monteiro do Nascimento. I study how children live the digital world together, with their friends, through the Sociology of Childhood (Corsaro, Sarmento). One simple idea guides everything I do: children produce culture, they don't just consume screens.
 
-**Ensino.** Dou aulas online de criação de tecnologias digitais para crianças, como jogos, apps e projetos de IA, pela [Educação Tecnológica Paula Peclat](https://paulapeclat.com.br), que acabou de sair da fase de validação e agora começa a crescer. Os projetos das turmas ficam em [paulapeclat.github.io](https://paulapeclat.github.io). Já tive alunos dos 27 estados do Brasil e de fora do país. A gente começa no concreto e vai chegando ao abstrato, passando por GDevelop, microStudio, Roblox/Luau e Python.
+**Teaching.** I teach online classes where children create digital technologies, such as games, apps and AI projects, through [Educação Tecnológica Paula Peclat](https://paulapeclat.com.br), which has just finished its validation phase and is now starting to grow. Students' projects live at [paulapeclat.github.io](https://paulapeclat.github.io). I've had students from all 27 Brazilian states and from abroad. We start with the concrete and move toward the abstract, through GDevelop, microStudio, Roblox/Luau and Python.
 
-**APedê Digital.** É o produto novo em que estou colocando tudo o que aprendi nesses anos de sala de aula. Está na reta final de desenvolvimento, e logo conto mais por aqui.
+**APedê Digital.** The new product where I'm putting everything I've learned in these years of teaching. It's in the final stretch of development, and I'll share more here soon.
 
 <div align="center">
-<img src="assets/construtor.svg" alt="Construtor de blocos montando as letras da APedê" width="100%">
+<img src="assets/construtor.svg" alt="Block builder assembling the letters of APedê" width="100%">
 </div>
 
-**Projetos.** Gosto de construir as ferramentas que me faltam. Aqui tem script de aula, simulador de sala e análise de dados de jogos, quase sempre nascidos de uma pergunta que surgiu com a turma.
+**Projects.** I like building the tools I'm missing. Here you'll find class scripts, a classroom simulator and game data analysis, almost always born from a question that came up with my students.
 
 <br>
 
-### 🧠 Temas de interesse
+### 🧠 Interests
 
-![educação midiática](https://img.shields.io/badge/educa%C3%A7%C3%A3o%20midi%C3%A1tica-E14489?style=flat-square)
-![infâncias](https://img.shields.io/badge/inf%C3%A2ncias-12A9DB?style=flat-square)
-![mídias digitais](https://img.shields.io/badge/m%C3%ADdias%20digitais-8D48E5?style=flat-square)
-![tecnologias educacionais](https://img.shields.io/badge/tecnologias%20educacionais-E98504?style=flat-square)
-![jogos digitais](https://img.shields.io/badge/jogos%20digitais-80C733?style=flat-square)
-![políticas educacionais para o contexto digital](https://img.shields.io/badge/pol%C3%ADticas%20educacionais%20para%20o%20contexto%20digital-6C36D0?style=flat-square)
+![media education](https://img.shields.io/badge/media%20education-E14489?style=flat-square)
+![childhoods](https://img.shields.io/badge/childhoods-12A9DB?style=flat-square)
+![digital media](https://img.shields.io/badge/digital%20media-8D48E5?style=flat-square)
+![educational technology](https://img.shields.io/badge/educational%20technology-E98504?style=flat-square)
+![digital games](https://img.shields.io/badge/digital%20games-80C733?style=flat-square)
+![education policy for the digital context](https://img.shields.io/badge/education%20policy%20for%20the%20digital%20context-6C36D0?style=flat-square)
 
 <br>
 
-### 🎮 A Trilha
+### 🎮 The Trail
 
 <div align="center">
-<img src="assets/trilha-rpg.svg" alt="Trilha da jornada, da Pedagogia às especializações, de JavaScript e Python a Jogos Digitais, até a APedê Digital e o Mestrado UFRRJ" width="100%">
+<img src="assets/trilha-rpg.svg" alt="Journey trail, from Pedagogy through specializations, from JavaScript and Python to Digital Games, up to APedê Digital and the Master's at UFRRJ (in Portuguese)" width="100%">
 </div>
 
 <br>
 
-### 📌 Agora
+### 📌 Now
 
 <!--STATUS-START-->
-🟢 Finalizando a qualificação do mestrado
+🟢 Finishing my master's qualifying exam
 <!--STATUS-END-->
 
 
 <br>
 
-### ✨ Recursos do dia em educação midiática, do Brasil para o mundo
+### ✨ Media education resources of the day, from Brazil to the world
 
 <!--RECURSO-START-->
-🇧🇷 **Brasil** · [TIC Kids Online Brasil (CETIC.br)](https://cetic.br/pesquisa/kids-online/): Principal levantamento nacional sobre uso de internet por crianças e adolescentes.
+🇧🇷 **Brazil** · [TIC Kids Online Brasil (CETIC.br)](https://cetic.br/pesquisa/kids-online/): Principal levantamento nacional sobre uso de internet por crianças e adolescentes. <sub>(PT)</sub>
 
-🌍 **Mundo** · [Data Detox Kit (Tactical Tech)](https://datadetoxkit.org): Guia para hábitos digitais mais saudáveis — privacidade, bem-estar e desinformação — com versão em português.
+🌍 **World** · [Data Detox Kit (Tactical Tech)](https://datadetoxkit.org): Guia para hábitos digitais mais saudáveis — privacidade, bem-estar e desinformação — com versão em português. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
-<sub>todo dia aparece aqui uma referência brasileira e uma internacional da minha lista <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
+<sub>every day, one Brazilian and one international resource from my curated list <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
 
 <br>
 
-### 🗺️ Mapa de Alcance
+### 🗺️ Reach Map
 
 <div align="center">
-<img src="assets/mapa-alcance.svg" alt="Mapa de alcance com alunos de todos os 27 estados do Brasil, Portugal, Moçambique e Nova York, com rotas partindo do Rio de Janeiro" width="100%">
+<img src="assets/mapa-alcance.svg" alt="Reach map with students from all 27 Brazilian states, Portugal, Mozambique and New York, with routes departing from Rio de Janeiro" width="100%">
 </div>
 
 <br>
@@ -88,16 +88,16 @@ Sou pedagoga, pesquisadora e game developer. Passo os dias entre crianças crian
 ### 📊 Educação Tecnológica Paula Peclat
 
 <div align="center">
-<img src="assets/painel.svg" alt="Painel no estilo learning analytics com minhas competências docentes, a trilha do currículo e o progresso do mestrado" width="100%">
+<img src="assets/painel.svg" alt="Learning-analytics style dashboard with my teaching competencies, the curriculum path and my master's progress (in Portuguese)" width="100%">
 <br><br>
-<img src="assets/stats.svg" alt="Atividade no GitHub" width="60%">
+<img src="assets/stats.svg" alt="GitHub activity" width="60%">
 </div>
 
 <br>
 
-### 🛠️ Ferramentas & tecnologias
+### 🛠️ Tools & technologies
 
-**Criação de jogos e apps, na ordem em que eu ensino**
+**Game and app creation, in the order I teach**
 
 ![Code.org](https://img.shields.io/badge/Code.org-00ADBC?style=flat-square&logoColor=white)
 ![Thunkable](https://img.shields.io/badge/Thunkable-FFB300?style=flat-square&logoColor=black)
@@ -110,7 +110,7 @@ Sou pedagoga, pesquisadora e game developer. Passo os dias entre crianças crian
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 
-**Linguagens e código**
+**Languages & code**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua%20%C2%B7%20Luau-2C2D72?style=flat-square&logo=lua&logoColor=white)
@@ -119,13 +119,13 @@ Sou pedagoga, pesquisadora e game developer. Passo os dias entre crianças crian
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
 
-**IA e automação**
+**AI & automation**
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Teachable Machine](https://img.shields.io/badge/Teachable%20Machine-4285F4?style=flat-square&logo=google&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-**Mídia e comunicação**
+**Media & communication**
 
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
@@ -134,42 +134,42 @@ Sou pedagoga, pesquisadora e game developer. Passo os dias entre crianças crian
 
 <br>
 
-### 🌆 Contribuições em 3D
+### 🌆 Contributions in 3D
 
 <div align="center">
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Calendário 3D de contribuições" width="100%">
+<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="100%">
 
-<img src="assets/github-snake.svg" alt="Cobrinha comendo as contribuições" width="100%">
+<img src="assets/github-snake.svg" alt="Snake eating my contributions" width="100%">
 
 </div>
 
 <br>
 
-### 📚 Como eu trabalho
+### 📚 How I work
 
-- **Começo pela criança.** Escuto, observo e monto a aula a partir do que ela tem curiosidade de saber.
-- **Teoria e prática andam juntas.** A pesquisa muda minha aula, e a aula me devolve perguntas novas pra pesquisa.
-- **Um passo de cada vez.** Do concreto ao abstrato, da brincadeira ao código.
-- **Ninguém cria sozinho.** A sala é um espaço de construção coletiva, e eu também aprendo com a turma.
-
-<br>
-
-### 💼 Bora fazer algo juntos?
-
-Adoro uma parceria! Se você pensa em algum destes caminhos, me chama:
-- **Pesquisa** sobre educação midiática, infâncias digitais e game design educacional
-- **Oficinas, cursos e mentorias** pra crianças ou pra educadores
-- **Ferramentas educacionais** e simuladores pedagógicos
-- **Consultoria** em políticas educacionais para o contexto digital
+- **I start with the child.** I listen, observe and build each class from what they're curious about.
+- **Theory and practice go together.** Research changes my classes, and my classes hand me new research questions.
+- **One step at a time.** From concrete to abstract, from play to code.
+- **Nobody creates alone.** The classroom is a space for building together, and I learn from my students too.
 
 <br>
 
-### 📫 Contato & redes
+### 💼 Let's build something together?
 
-[![Site](https://img.shields.io/badge/paulapeclat.com.br-12A9DB?style=flat-square&logo=googlechrome&logoColor=white)](https://paulapeclat.com.br)
-[![Projetos das turmas](https://img.shields.io/badge/projetos%20das%20turmas-8D48E5?style=flat-square&logo=github&logoColor=white)](https://paulapeclat.github.io)
-[![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo%20Lattes-4B7CB6?style=flat-square)](https://lattes.cnpq.br/7801922150368918)
+I love a good partnership! If you're thinking about any of these paths, reach out:
+- **Research** on media education, digital childhoods and educational game design
+- **Workshops, courses and mentoring** for children or educators
+- **Educational tools** and pedagogical simulators
+- **Consulting** on education policy for the digital context
+
+<br>
+
+### 📫 Contact & links
+
+[![Website](https://img.shields.io/badge/paulapeclat.com.br-12A9DB?style=flat-square&logo=googlechrome&logoColor=white)](https://paulapeclat.com.br)
+[![students' projects](https://img.shields.io/badge/students%27%20projects-8D48E5?style=flat-square&logo=github&logoColor=white)](https://paulapeclat.github.io)
+[![Lattes CV](https://img.shields.io/badge/Lattes%20CV-4B7CB6?style=flat-square)](https://lattes.cnpq.br/7801922150368918)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-6535-7090)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulapeclat/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@ppeclat)
@@ -178,5 +178,5 @@ Adoro uma parceria! Se você pensa em algum destes caminhos, me chama:
 ---
 
 <div align="center">
-<sub><a href="README.en.md">🇺🇸 English version</a></sub>
+<sub>🇺🇸 **English** · <a href="README.pt.md">🇧🇷 Português</a> · <a href="README.es.md">🇪🇸 Español</a> · <a href="README.fr.md">🇫🇷 Français</a></sub>
 </div>
