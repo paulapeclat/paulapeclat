@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
 Lê status.json e substitui o conteúdo entre os marcadores
-<!--STATUS-START--> e <!--STATUS-END--> no README.md e no README.en.md.
+<!--STATUS-START--> e <!--STATUS-END--> no README.md (inglês, página principal) e nas versões
+em português, espanhol e francês (README.pt.md, README.es.md, README.fr.md).
 
-Paula só edita status.json (emoji + texto; "text_en" é opcional para a
-versão em inglês) e comita. O workflow roda este script automaticamente.
+Paula só edita status.json (emoji + texto; "text_en", "text_es" e "text_fr"
+são opcionais) e comita. O workflow roda este script automaticamente.
 """
 import json
 import re
@@ -46,8 +47,11 @@ def main():
     text = status.get("text", "")
     text_en = status.get("text_en") or text  # cai no texto em PT se não houver tradução
 
-    atualizar(ROOT / "README.md", emoji, text)
-    atualizar(ROOT / "README.en.md", emoji, text_en)
+    atualizar(ROOT / "README.pt.md", emoji, text)
+    atualizar(ROOT / "README.md", emoji, text_en)
+    # espanhol e francês: sem tradução, usa o inglês
+    atualizar(ROOT / "README.es.md", emoji, status.get("text_es") or text_en)
+    atualizar(ROOT / "README.fr.md", emoji, status.get("text_fr") or text_en)
 
 
 if __name__ == "__main__":
