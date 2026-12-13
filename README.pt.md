@@ -17,6 +17,8 @@
 
 Oi! Eu sou a Paula Peclat 👋
 
+**Educadora digital formando a próxima geração de criadores de tecnologia.**
+
 Sou pedagoga, pesquisadora e game developer. Passo os dias entre crianças criando jogos, artigos sobre infâncias e scripts que eu mesma uso nas aulas. Este perfil é meio caderno de campo, meio fliperama. Fique à vontade pra mexer em tudo.
 
 <br>
@@ -80,7 +82,7 @@ Sou pedagoga, pesquisadora e game developer. Passo os dias entre crianças crian
 ### 🗺️ Mapa de Alcance
 
 <div align="center">
-<img src="assets/mapa-alcance.svg" alt="Mapa de alcance com alunos de todos os 27 estados do Brasil, Portugal, Moçambique e Nova York, com rotas partindo do Rio de Janeiro" width="100%">
+<img src="assets/mapa-alcance.svg" alt="Mapa de alcance com alunos de todos os 27 estados do Brasil, Portugal, França, Moçambique e Nova York, com rotas partindo do Rio de Janeiro" width="100%">
 </div>
 
 <br>
