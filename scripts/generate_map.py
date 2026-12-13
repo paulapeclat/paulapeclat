@@ -3,7 +3,7 @@
 Gera assets/mapa-alcance.svg a partir de data/alcance.json.
 
 Os contornos de cada estado vêm da malha real das UFs (data/brasil-ufs.json)
-Portugal e Moçambique são projetados de coordenadas reais do litoral e da fronteira.
+Portugal, França e Moçambique são projetados de coordenadas reais do litoral e da fronteira.
 
 Paula só edita data/alcance.json (base, lista de estados, textos) e comita.
 O workflow regenera o mapa automaticamente.
@@ -134,6 +134,32 @@ def render_mz():
     return "\n".join(parts)
 
 
+# ----------------------------------------------------------------- FRANÇA
+# Contorno real do continente e da Córsega (Natural Earth, via johan/world.geo.json),
+# em data/franca.json.
+FR_FILE = ROOT / "data" / "franca.json"
+FR_SY = 12.5
+FR_SX = FR_SY * 0.69  # cos(46.5°)
+FR_LON0, FR_LAT0 = -4.7, 51.25
+FR_W, FR_H = 14.35 * FR_SX, 9.95 * FR_SY
+FR_ORIGIN = (636, 62)
+FR_PIN = (2.35, 48.86)  # Paris
+
+
+def fr(lon, lat):
+    return round((lon - FR_LON0) * FR_SX, 1), round((FR_LAT0 - lat) * FR_SY, 1)
+
+
+def render_fr():
+    paises = json.loads(FR_FILE.read_text(encoding="utf-8"))
+    parts = [f'    <g fill="{ROXO}" fill-opacity="0.55" stroke="{PRETO}" stroke-width="0.7" stroke-linejoin="round">']
+    for nome, aneis in paises.items():
+        d = " ".join(polygon(anel, fr) for anel in aneis)
+        parts.append(f'      <path d="{d}"><title>{nome}</title></path>')
+    parts.append("    </g>")
+    return "\n".join(parts)
+
+
 def esc(s: str) -> str:
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
@@ -242,10 +268,14 @@ def main():
     mx, my = MZ_ORIGIN[0] + mz_pin[0], MZ_ORIGIN[1] + mz_pin[1]
     rota_mz = f"M {bx:g} {by:g} Q {bx + (mx - bx) * 0.5:.0f} 215 {mx:g} {my:g}"
     mz_svg = render_mz()
+    fr_pin = fr(*FR_PIN)
+    fx, fy = FR_ORIGIN[0] + fr_pin[0], FR_ORIGIN[1] + fr_pin[1]
+    rota_fr = f"M {bx:g} {by:g} Q {bx + (fx - bx) * 0.5:.0f} 10 {fx:g} {fy:g}"
+    fr_svg = render_fr()
 
     ufs_svg, _ = render_ufs(estados)
 
-    svg = f'''<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Mapa de alcance com geografia real: {caption}, Portugal, Moçambique e Nova York, com rotas animadas partindo da base {base}">
+    svg = f'''<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Mapa de alcance com geografia real: {caption}, Portugal, França, Moçambique e Nova York, com rotas animadas partindo da base {base}">
   <defs>
     <radialGradient id="mGlowCyan" cx="18%" cy="75%" r="60%">
       <stop offset="0%" stop-color="{AZUL}" stop-opacity="0.25"/>
@@ -266,6 +296,10 @@ def main():
     <linearGradient id="arcGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="{ROSA}"/>
       <stop offset="100%" stop-color="{AZUL}"/>
+    </linearGradient>
+    <linearGradient id="arcGrad4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{ROSA}"/>
+      <stop offset="100%" stop-color="{ROXO}"/>
     </linearGradient>
     <linearGradient id="arcGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="{ROSA}"/>
@@ -350,6 +384,19 @@ def main():
     <text x="{PT_W / 2:g}" y="{PT_H + 38:g}" font-size="10.5" font-weight="600" fill="{AZUL}" text-anchor="middle" opacity="0.85">aulas online</text>
   </g>
 
+  <!-- ================= FRANÇA (contorno real) ================= -->
+  <g transform="translate({FR_ORIGIN[0]},{FR_ORIGIN[1]})">
+    <animateTransform attributeName="transform" type="translate" values="{FR_ORIGIN[0]} {FR_ORIGIN[1]};{FR_ORIGIN[0]} {FR_ORIGIN[1] - 6};{FR_ORIGIN[0]} {FR_ORIGIN[1]}" dur="8.5s" repeatCount="indefinite"/>
+{fr_svg}
+    <circle cx="{fr_pin[0]:g}" cy="{fr_pin[1]:g}" r="10" fill="none" stroke="{ROXO}" stroke-width="1.4">
+      <animate attributeName="r" values="4;16" dur="2.6s" begin="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2.6s" begin="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="{fr_pin[0]:g}" cy="{fr_pin[1]:g}" r="4.5" fill="{ROXO}" stroke="#FFFFFF" stroke-width="1"/>
+    <text x="{FR_W / 2:g}" y="{FR_H + 20:g}" font-size="13" font-weight="700" fill="rgba(255,255,255,0.85)" text-anchor="middle">França</text>
+    <text x="{FR_W / 2:g}" y="{FR_H + 36:g}" font-size="10.5" font-weight="600" fill="{ROXO}" text-anchor="middle" opacity="0.85">aulas online</text>
+  </g>
+
   <!-- ================= MOÇAMBIQUE (contorno real) ================= -->
   <g transform="translate({MZ_ORIGIN[0]},{MZ_ORIGIN[1]})">
     <animateTransform attributeName="transform" type="translate" values="{MZ_ORIGIN[0]} {MZ_ORIGIN[1]};{MZ_ORIGIN[0]} {MZ_ORIGIN[1] - 6};{MZ_ORIGIN[0]} {MZ_ORIGIN[1]}" dur="9s" repeatCount="indefinite"/>
@@ -373,6 +420,18 @@ def main():
   <path id="rota-mz" d="{rota_mz}" fill="none" stroke="url(#arcGrad3)" stroke-width="2" stroke-dasharray="3 9" opacity="0.8">
     <animate attributeName="stroke-dashoffset" values="0;-12" dur="0.9s" begin="0.3s" repeatCount="indefinite"/>
   </path>
+
+  <path id="rota-fr" d="{rota_fr}" fill="none" stroke="url(#arcGrad4)" stroke-width="2" stroke-dasharray="3 9" opacity="0.8">
+    <animate attributeName="stroke-dashoffset" values="0;-12" dur="0.9s" begin="0.6s" repeatCount="indefinite"/>
+  </path>
+  <g>
+    <animateMotion dur="6.6s" begin="0.8s" repeatCount="indefinite" rotate="auto">
+      <mpath xlink:href="#rota-fr"/>
+    </animateMotion>
+    <circle r="5.5" fill="{ROXO}" opacity="0.25"/>
+    <circle r="2.6" fill="#FFFFFF"/>
+    <rect x="-14" y="-1" width="12" height="2" rx="1" fill="{ROXO}" opacity="0.5"/>
+  </g>
 
   <g>
     <animateMotion dur="5.5s" repeatCount="indefinite" rotate="auto">
