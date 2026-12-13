@@ -17,6 +17,8 @@
 
 Hi! I'm Paula Peclat 👋
 
+**Digital educator raising the next generation of technology creators.**
+
 I'm an educator, researcher and game developer. My days go by among children, creating games, writing papers about childhoods and building scripts I use in my own classes. This profile is part field notebook, part arcade. Feel free to poke around.
 
 <br>
@@ -80,7 +82,7 @@ I'm an educator, researcher and game developer. My days go by among children, cr
 ### 🗺️ Reach Map
 
 <div align="center">
-<img src="assets/mapa-alcance.svg" alt="Reach map with students from all 27 Brazilian states, Portugal, Mozambique and New York, with routes departing from Rio de Janeiro" width="100%">
+<img src="assets/mapa-alcance.svg" alt="Reach map with students from all 27 Brazilian states, Portugal, France, Mozambique and New York, with routes departing from Rio de Janeiro" width="100%">
 </div>
 
 <br>
