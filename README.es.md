@@ -70,9 +70,9 @@ Soy pedagoga, investigadora y game developer. Paso los días entre niñas y niñ
 ### ✨ Recursos del día en educación mediática, de Brasil para el mundo
 
 <!--RECURSO-START-->
-🇧🇷 **Brasil** · [CETIC.br](https://cetic.br): Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação; dados sobre TIC em educação, domicílios e cultura. <sub>(PT)</sub>
+🇧🇷 **Brasil** · [Cursos EducaMídia](https://educamidia.org.br): Formações gratuitas em educação midiática para educadores brasileiros. <sub>(PT)</sub>
 
-🌍 **Mundo** · [Comunicar](https://www.revistacomunicar.com): Revista ibero-americana de comunicação e educação, indexada internacionalmente. <sub>(PT)</sub>
+🌍 **Mundo** · [UNESCO — Media and Information Literacy](https://www.unesco.org/en/media-information-literacy): Programa global de alfabetização midiática e informacional; Semana Global de MIL. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>cada día aparece aquí una referencia brasileña y una internacional de mi lista <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
