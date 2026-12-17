@@ -70,9 +70,9 @@ Soy pedagoga, investigadora y game developer. Paso los días entre niñas y niñ
 ### ✨ Recursos del día en educación mediática, de Brasil para el mundo
 
 <!--RECURSO-START-->
-🇧🇷 **Brasil** · [InternetSegura.br (NIC.br)](https://internetsegura.br): Portal do NIC.br com guias de uso seguro da internet para crianças, famílias e escolas. <sub>(PT)</sub>
+🇧🇷 **Brasil** · [EduCapes](https://educapes.capes.gov.br): Repositório de recursos educacionais abertos mantido pela CAPES. <sub>(PT)</sub>
 
-🌍 **Mundo** · [5Rights Foundation](https://5rightsfoundation.com): Direitos digitais de crianças e adolescentes; incidência em design e regulação. <sub>(PT)</sub>
+🌍 **Mundo** · [Media Education Lab](https://mediaeducationlab.com): Laboratório de Renee Hobbs (EUA) com materiais e pesquisa em educação midiática (inglês). <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>cada día aparece aquí una referencia brasileña y una internacional de mi lista <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
