@@ -70,9 +70,9 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### ✨ Ressources du jour en éducation aux médias, du Brésil vers le monde
 
 <!--RECURSO-START-->
-🇧🇷 **Brésil** · [EduCapes](https://educapes.capes.gov.br): Repositório de recursos educacionais abertos mantido pela CAPES. <sub>(PT)</sub>
+🇧🇷 **Brésil** · [Plataforma MEC RED](https://plataformaintegrada.mec.gov.br): Plataforma do MEC de recursos educacionais digitais para professores. <sub>(PT)</sub>
 
-🌍 **Monde** · [Media Education Lab](https://mediaeducationlab.com): Laboratório de Renee Hobbs (EUA) com materiais e pesquisa em educação midiática (inglês). <sub>(PT)</sub>
+🌍 **Monde** · [MediaSmarts](https://mediasmarts.ca): Centro canadense de literacia digital e midiática, com currículos por faixa etária (inglês/francês). <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>chaque jour, une référence brésilienne et une internationale tirées de ma liste <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
