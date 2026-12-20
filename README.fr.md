@@ -70,9 +70,9 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### ✨ Ressources du jour en éducation aux médias, du Brésil vers le monde
 
 <!--RECURSO-START-->
-🇧🇷 **Brésil** · [Comunicação & Educação (ECA-USP)](https://www.revistas.usp.br/comueduc): Periódico brasileiro de referência na interface comunicação/educação. <sub>(PT)</sub>
+🇧🇷 **Brésil** · [BNCC — Base Nacional Comum Curricular](http://basenacionalcomum.mec.gov.br): A Competência Geral 5 trata de cultura digital; base para inserir educação midiática no currículo. <sub>(PT)</sub>
 
-🌍 **Monde** · [Common Sense Media](https://www.commonsensemedia.org): Resenhas e guias de mídia para famílias, organizados por idade (inglês). <sub>(PT)</sub>
+🌍 **Monde** · [Common Sense Education](https://www.commonsense.org/education): Currículos de cidadania digital e avaliações de mídia para famílias e escolas (inglês). <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>chaque jour, une référence brésilienne et une internationale tirées de ma liste <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
