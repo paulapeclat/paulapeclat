@@ -70,9 +70,9 @@ Soy pedagoga, investigadora y game developer. Paso los días entre niñas y niñ
 ### ✨ Recursos del día en educación mediática, de Brasil para el mundo
 
 <!--RECURSO-START-->
-🇧🇷 **Brasil** · [BNCC — Base Nacional Comum Curricular](http://basenacionalcomum.mec.gov.br): A Competência Geral 5 trata de cultura digital; base para inserir educação midiática no currículo. <sub>(PT)</sub>
+🇧🇷 **Brasil** · [Lei 14.533/2023 — Política Nacional de Educação Digital (PNED)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14533.htm): Estrutura a educação digital no Brasil em quatro eixos, incluindo capacitação e letramento digital. <sub>(PT)</sub>
 
-🌍 **Mundo** · [Common Sense Education](https://www.commonsense.org/education): Currículos de cidadania digital e avaliações de mídia para famílias e escolas (inglês). <sub>(PT)</sub>
+🌍 **Mundo** · [NAMLE — National Association for Media Literacy Education](https://namle.net): Rede norte-americana de educação midiática (inglês). <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>cada día aparece aquí una referencia brasileña y una internacional de mi lista <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
