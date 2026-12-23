@@ -70,9 +70,9 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### ✨ Ressources du jour en éducation aux médias, du Brésil vers le monde
 
 <!--RECURSO-START-->
-🇧🇷 **Brésil** · [Lei 15.100/2025 — uso de celulares nas escolas](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15100.htm): Restringe o uso de dispositivos móveis na educação básica; contexto essencial para o debate de mediação escolar. <sub>(PT)</sub>
+🇧🇷 **Brésil** · [Marco Civil da Internet — Lei 12.965/2014](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm): Princípios, garantias e deveres para o uso da internet no Brasil. <sub>(PT)</sub>
 
-🌍 **Monde** · [Global Kids Online](http://globalkidsonline.net): Rede internacional de pesquisa sobre infâncias e internet (LSE/UNICEF). <sub>(PT)</sub>
+🌍 **Monde** · [Currículo de Alfabetização Midiática e Informacional para Professores (UNESCO)](https://unesdoc.unesco.org): Documento de referência da UNESCO para formação docente em AMI/MIL. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>chaque jour, une référence brésilienne et une internationale tirées de ma liste <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
