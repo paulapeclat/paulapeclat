@@ -70,9 +70,9 @@ Soy pedagoga, investigadora y game developer. Paso los días entre niñas y niñ
 ### ✨ Recursos del día en educación mediática, de Brasil para el mundo
 
 <!--RECURSO-START-->
-🇧🇷 **Brasil** · [Marco Civil da Internet — Lei 12.965/2014](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm): Princípios, garantias e deveres para o uso da internet no Brasil. <sub>(PT)</sub>
+🇧🇷 **Brasil** · [LGPD — Lei 13.709/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm): Proteção de dados pessoais, com atenção especial a crianças e adolescentes (art. 14). <sub>(PT)</sub>
 
-🌍 **Mundo** · [Currículo de Alfabetização Midiática e Informacional para Professores (UNESCO)](https://unesdoc.unesco.org): Documento de referência da UNESCO para formação docente em AMI/MIL. <sub>(PT)</sub>
+🌍 **Mundo** · [Code.org — formação para educadores](https://code.org/educate): Trilhas gratuitas de ciência da computação com foco pedagógico (inglês/português parcial). <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>cada día aparece aquí una referencia brasileña y una internacional de mi lista <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
