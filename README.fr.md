@@ -70,9 +70,9 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### ✨ Ressources du jour en éducation aux médias, du Brésil vers le monde
 
 <!--RECURSO-START-->
-🇧🇷 **Brésil** · [LGPD — Lei 13.709/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm): Proteção de dados pessoais, com atenção especial a crianças e adolescentes (art. 14). <sub>(PT)</sub>
+🇧🇷 **Brésil** · [Estatuto da Criança e do Adolescente (ECA)](https://www.planalto.gov.br/ccivil_03/leis/l8069.htm): Fundamento dos direitos de crianças e adolescentes, inclusive no ambiente digital. <sub>(PT)</sub>
 
-🌍 **Monde** · [Code.org — formação para educadores](https://code.org/educate): Trilhas gratuitas de ciência da computação com foco pedagógico (inglês/português parcial). <sub>(PT)</sub>
+🌍 **Monde** · [Code.org](https://code.org): Programação em blocos com trilhas estruturadas por faixa etária. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>chaque jour, une référence brésilienne et une internationale tirées de ma liste <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
