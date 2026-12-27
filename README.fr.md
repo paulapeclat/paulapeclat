@@ -70,9 +70,9 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### ✨ Ressources du jour en éducation aux médias, du Brésil vers le monde
 
 <!--RECURSO-START-->
-🇧🇷 **Brésil** · [EducaMídia (Instituto Palavra Aberta)](https://educamidia.org.br): Principal programa brasileiro de educação midiática; materiais gratuitos, formação e currículo. <sub>(PT)</sub>
+🇧🇷 **Brésil** · [SaferNet Brasil](https://www.safernet.org.br): Cidadania digital, enfrentamento a violências online e canal de denúncias. <sub>(PT)</sub>
 
-🌍 **Monde** · [Scratch](https://scratch.mit.edu): Criação de histórias, jogos e animações; comunidade e remix como prática de cultura participativa. <sub>(PT)</sub>
+🌍 **Monde** · [Thunkable](https://thunkable.com): Criação de aplicativos móveis por blocos. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>chaque jour, une référence brésilienne et une internationale tirées de ma liste <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
