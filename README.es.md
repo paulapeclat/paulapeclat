@@ -70,9 +70,9 @@ Soy pedagoga, investigadora y game developer. Paso los días entre niñas y niñ
 ### ✨ Recursos del día en educación mediática, de Brasil para el mundo
 
 <!--RECURSO-START-->
-🇧🇷 **Brasil** · [SaferNet Brasil](https://www.safernet.org.br): Cidadania digital, enfrentamento a violências online e canal de denúncias. <sub>(PT)</sub>
+🇧🇷 **Brasil** · [Instituto Alana](https://alana.org.br): Direitos da criança, incluindo o programa Criança e Consumo e o debate sobre publicidade infantil. <sub>(PT)</sub>
 
-🌍 **Mundo** · [Thunkable](https://thunkable.com): Criação de aplicativos móveis por blocos. <sub>(PT)</sub>
+🌍 **Mundo** · [Microsoft MakeCode Arcade](https://arcade.makecode.com): Jogos retrô por blocos com transição gradual para JavaScript/Python. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>cada día aparece aquí una referencia brasileña y una internacional de mi lista <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>

@@ -70,9 +70,9 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### ✨ Ressources du jour en éducation aux médias, du Brésil vers le monde
 
 <!--RECURSO-START-->
-🇧🇷 **Brésil** · [SaferNet Brasil](https://www.safernet.org.br): Cidadania digital, enfrentamento a violências online e canal de denúncias. <sub>(PT)</sub>
+🇧🇷 **Brésil** · [Instituto Alana](https://alana.org.br): Direitos da criança, incluindo o programa Criança e Consumo e o debate sobre publicidade infantil. <sub>(PT)</sub>
 
-🌍 **Monde** · [Thunkable](https://thunkable.com): Criação de aplicativos móveis por blocos. <sub>(PT)</sub>
+🌍 **Monde** · [Microsoft MakeCode Arcade](https://arcade.makecode.com): Jogos retrô por blocos com transição gradual para JavaScript/Python. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>chaque jour, une référence brésilienne et une internationale tirées de ma liste <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
