@@ -70,9 +70,9 @@ Soy pedagoga, investigadora y game developer. Paso los días entre niñas y niñ
 ### ✨ Recursos del día en educación mediática, de Brasil para el mundo
 
 <!--RECURSO-START-->
-🇧🇷 **Brasil** · [Instituto Alana](https://alana.org.br): Direitos da criança, incluindo o programa Criança e Consumo e o debate sobre publicidade infantil. <sub>(PT)</sub>
+🇧🇷 **Brasil** · [CGI.br — Comitê Gestor da Internet no Brasil](https://cgi.br): Governança da internet no Brasil; publicações e princípios. <sub>(PT)</sub>
 
-🌍 **Mundo** · [Microsoft MakeCode Arcade](https://arcade.makecode.com): Jogos retrô por blocos com transição gradual para JavaScript/Python. <sub>(PT)</sub>
+🌍 **Mundo** · [microStudio](https://microstudio.dev): Engine de jogos leve e gratuita, ponte entre blocos e código. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>cada día aparece aquí una referencia brasileña y una internacional de mi lista <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
