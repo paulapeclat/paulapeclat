@@ -70,9 +70,9 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### ✨ Ressources du jour en éducation aux médias, du Brésil vers le monde
 
 <!--RECURSO-START-->
-🇧🇷 **Brésil** · [CGI.br — Comitê Gestor da Internet no Brasil](https://cgi.br): Governança da internet no Brasil; publicações e princípios. <sub>(PT)</sub>
+🇧🇷 **Brésil** · [Instituto Vero](https://vero.org.br): Educação midiática e cidadania digital, com foco em jovens e criadores de conteúdo. <sub>(PT)</sub>
 
-🌍 **Monde** · [microStudio](https://microstudio.dev): Engine de jogos leve e gratuita, ponte entre blocos e código. <sub>(PT)</sub>
+🌍 **Monde** · [GDevelop](https://gdevelop.io): Engine de jogos sem código (eventos), open source. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>chaque jour, une référence brésilienne et une internationale tirées de ma liste <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
