@@ -70,9 +70,9 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### ✨ Ressources du jour en éducation aux médias, du Brésil vers le monde
 
 <!--RECURSO-START-->
-🇧🇷 **Brésil** · [Instituto Vero](https://vero.org.br): Educação midiática e cidadania digital, com foco em jovens e criadores de conteúdo. <sub>(PT)</sub>
+🇧🇷 **Brésil** · [Redes Cordiais](https://redescordiais.com.br): Formação de influenciadores e jovens para o combate à desinformação e o diálogo online. <sub>(PT)</sub>
 
-🌍 **Monde** · [GDevelop](https://gdevelop.io): Engine de jogos sem código (eventos), open source. <sub>(PT)</sub>
+🌍 **Monde** · [Roblox Studio + Roblox Education](https://education.roblox.com): Criação de experiências 3D com Luau; materiais educacionais oficiais. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>chaque jour, une référence brésilienne et une internationale tirées de ma liste <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
