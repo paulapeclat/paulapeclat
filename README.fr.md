@@ -70,9 +70,9 @@ Je suis pédagogue, chercheuse et game developer. Je passe mes journées avec de
 ### ✨ Ressources du jour en éducation aux médias, du Brésil vers le monde
 
 <!--RECURSO-START-->
-🇧🇷 **Brésil** · [Redes Cordiais](https://redescordiais.com.br): Formação de influenciadores e jovens para o combate à desinformação e o diálogo online. <sub>(PT)</sub>
+🇧🇷 **Brésil** · [Lupa Educação](https://lupa.uol.com.br/educacao): Braço educativo da Agência Lupa: oficinas e cursos de checagem de fatos para escolas. <sub>(PT)</sub>
 
-🌍 **Monde** · [Roblox Studio + Roblox Education](https://education.roblox.com): Criação de experiências 3D com Luau; materiais educacionais oficiais. <sub>(PT)</sub>
+🌍 **Monde** · [Teachable Machine](https://teachablemachine.withgoogle.com): Treinamento de modelos de IA sem código; ótima porta de entrada para discutir vieses e dados. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>chaque jour, une référence brésilienne et une internationale tirées de ma liste <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
