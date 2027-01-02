@@ -70,9 +70,9 @@ Soy pedagoga, investigadora y game developer. Paso los días entre niñas y niñ
 ### ✨ Recursos del día en educación mediática, de Brasil para el mundo
 
 <!--RECURSO-START-->
-🇧🇷 **Brasil** · [Lupa Educação](https://lupa.uol.com.br/educacao): Braço educativo da Agência Lupa: oficinas e cursos de checagem de fatos para escolas. <sub>(PT)</sub>
+🇧🇷 **Brasil** · [Aos Fatos](https://aosfatos.org): Agência de checagem de fatos com projetos de letramento informacional. <sub>(PT)</sub>
 
-🌍 **Mundo** · [Teachable Machine](https://teachablemachine.withgoogle.com): Treinamento de modelos de IA sem código; ótima porta de entrada para discutir vieses e dados. <sub>(PT)</sub>
+🌍 **Mundo** · [Canva para Educação](https://www.canva.com/pt_br/educacao/): Produção de mídia (design, apresentações, vídeo) com contas educacionais gratuitas. <sub>(PT)</sub>
 <!--RECURSO-END-->
 
 <sub>cada día aparece aquí una referencia brasileña y una internacional de mi lista <a href="https://github.com/paulapeclat/awesome-educacao-midiatica">awesome-educacao-midiatica</a> ⭐</sub>
